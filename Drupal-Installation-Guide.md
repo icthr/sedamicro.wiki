@@ -11,6 +11,7 @@
 > Installation complete.  User name: admin  User password: y4z6KqCuAt
 
 -If you do not wish to use mod_rewrite to change the URLs to “clean” URLs, you can disable it:
+
     # drush vset clean_url 0 –yes  
     # drush dl ctools s3fs libraries system awssdk2 composer_manager  
     # drush en composer_manager  
