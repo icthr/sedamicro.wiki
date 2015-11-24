@@ -1,10 +1,12 @@
 
 -create user and db, grant all access to this DB to user added just added.
-    # drush dl drupal –drupal-project-rename=example
-    # cd example
-    # drush dl drupal --drupal-project-rename=example
-    # cd example
-    # drush site-install standard --db-url='mysql://[db_user]:[db_pass]@localhost/[db_name]' --site-name=Example
+
+    # drush dl drupal –drupal-project-rename=example  
+    # cd example  
+    # drush dl drupal --drupal-project-rename=example  
+    # cd example  
+    # drush site-install standard --db-url='mysql://[db_user]:[db_pass]@localhost/[db_name]' --site-name=Example  
+
 -wait for a line like this:
 > Installation complete.  User name: admin  User password: y4z6HqCuAt
 -If you do not wish to use mod_rewrite to change the URLs to “clean” URLs, you can disable it:
